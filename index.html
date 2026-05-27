@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Día Mamá ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="particles-container"></div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-glow hero-glow--1"></div>
+    <div class="hero-glow hero-glow--2"></div>
+    <div class="hero-glow hero-glow--3"></div>
+    <div class="hero-glow hero-glow--4"></div>
+    <div class="hero-content">
+      <div class="hero-illustration">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="heroBg" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff5f9" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#f0e6ff" stop-opacity="0.3"/>
+            </radialGradient>
+            <linearGradient id="heartFill" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff6b9d"/>
+              <stop offset="100%" stop-color="#c084fc"/>
+            </linearGradient>
+            <linearGradient id="heartInner" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.4)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0.1)"/>
+            </linearGradient>
+            <linearGradient id="vineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7dd181"/>
+              <stop offset="100%" stop-color="#6bc77a"/>
+            </linearGradient>
+            <filter id="heartShadow">
+              <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="rgba(255,107,157,0.3)"/>
+            </filter>
+            <g id="petal-flower">
+              <ellipse cx="0" cy="-9" rx="4.5" ry="11" fill="#ff8fab" opacity="0.85"/>
+              <ellipse cx="0" cy="-9" rx="4.5" ry="11" fill="#ff8fab" opacity="0.85" transform="rotate(72)"/>
+              <ellipse cx="0" cy="-9" rx="4.5" ry="11" fill="#ff8fab" opacity="0.85" transform="rotate(144)"/>
+              <ellipse cx="0" cy="-9" rx="4.5" ry="11" fill="#ff8fab" opacity="0.85" transform="rotate(216)"/>
+              <ellipse cx="0" cy="-9" rx="4.5" ry="11" fill="#ff8fab" opacity="0.85" transform="rotate(288)"/>
+              <circle cx="0" cy="0" r="4" fill="#f5c842"/>
+            </g>
+            <g id="small-flower">
+              <circle cx="0" cy="-5" r="4" fill="#c084fc" opacity="0.7"/>
+              <circle cx="4.8" cy="-1.5" r="4" fill="#c084fc" opacity="0.7"/>
+              <circle cx="2.9" cy="4" r="4" fill="#c084fc" opacity="0.7"/>
+              <circle cx="-2.9" cy="4" r="4" fill="#c084fc" opacity="0.7"/>
+              <circle cx="-4.8" cy="-1.5" r="4" fill="#c084fc" opacity="0.7"/>
+              <circle cx="0" cy="0" r="2.5" fill="#ffd700"/>
+            </g>
+            <g id="leaf">
+              <path d="M0,0 Q6,-12 0,-22 Q-6,-12 0,0Z" fill="#7dd181" opacity="0.7"/>
+            </g>
+          </defs>
+
+          <!-- Background -->
+          <circle cx="250" cy="250" r="240" fill="url(#heroBg)"/>
+          <circle cx="250" cy="250" r="180" fill="none" stroke="rgba(192,132,252,0.15)" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+          <!-- Swirl frame -->
+          <path d="M60,250 C60,100 120,50 250,50 C380,50 440,100 440,250 C440,400 380,450 250,450 C120,450 60,400 60,250Z" fill="none" stroke="url(#vineGrad)" stroke-width="2" opacity="0.35" stroke-dasharray="8 6"/>
+
+          <!-- Vines -->
+          <path d="M50,420 Q120,340 180,290 Q240,240 250,370" fill="none" stroke="#7dd181" stroke-width="2.5" opacity="0.5"/>
+          <path d="M450,420 Q380,340 320,290 Q260,240 250,370" fill="none" stroke="#7dd181" stroke-width="2.5" opacity="0.5"/>
+          <path d="M60,200 Q130,250 180,280 Q220,300 250,300" fill="none" stroke="#7dd181" stroke-width="2" opacity="0.35"/>
+          <path d="M440,200 Q370,250 320,280 Q280,300 250,300" fill="none" stroke="#7dd181" stroke-width="2" opacity="0.35"/>
+
+          <!-- Leaves -->
+          <use href="#leaf" x="120" y="320" transform="rotate(-30 120 320) scale(1.2)"/>
+          <use href="#leaf" x="350" y="310" transform="rotate(30 350 310) scale(1.2)"/>
+          <use href="#leaf" x="100" y="230" transform="rotate(20 100 230) scale(0.9)"/>
+          <use href="#leaf" x="390" y="240" transform="rotate(-20 390 240) scale(0.9)"/>
+
+          <!-- Main Heart -->
+          <path d="M250,390 C250,390 110,280 110,190 C110,120 165,90 250,170 C335,90 390,120 390,190 C390,280 250,390 250,390Z" fill="url(#heartFill)" filter="url(#heartShadow)"/>
+
+          <!-- Inner heart highlight -->
+          <path d="M250,360 C250,360 145,270 145,205 C145,150 185,125 250,195 C315,125 355,150 355,205 C355,270 250,360 250,360Z" fill="url(#heartInner)"/>
+
+          <!-- Small flowers around heart -->
+          <use href="#petal-flower" x="110" y="190" transform="scale(1.3) translate(-25,-15)"/>
+          <use href="#petal-flower" x="390" y="190" transform="scale(1.1) translate(35,-15)"/>
+          <use href="#small-flower" x="80" y="300" transform="scale(1.4) translate(-18,-65)"/>
+          <use href="#small-flower" x="420" y="310" transform="scale(1.2) translate(75,-55)"/>
+          <use href="#small-flower" x="130" y="380" transform="scale(1.5) translate(-25,-85)"/>
+          <use href="#small-flower" x="370" y="380" transform="scale(1.3) translate(80,-75)"/>
+          <use href="#small-flower" x="250" y="440" transform="scale(1.6) translate(-55,-100)"/>
+
+          <!-- Text: Mamá -->
+          <text x="250" y="270" font-family="'Dancing Script', serif" font-size="54" fill="white" text-anchor="middle" font-weight="700" opacity="0.95">Mamá</text>
+          <text x="250" y="300" font-family="'Poppins', sans-serif" font-size="12" fill="rgba(255,255,255,0.7)" text-anchor="middle" font-weight="300" letter-spacing="4">TE AMO</text>
+
+          <!-- Decorative dots -->
+          <circle cx="250" cy="450" r="3.5" fill="#ff6b9d" opacity="0.5"/>
+          <circle cx="230" cy="456" r="2.5" fill="#c084fc" opacity="0.5"/>
+          <circle cx="270" cy="456" r="2.5" fill="#c084fc" opacity="0.5"/>
+          <circle cx="210" cy="460" r="2" fill="#ff8fab" opacity="0.4"/>
+          <circle cx="290" cy="460" r="2" fill="#ff8fab" opacity="0.4"/>
+        </svg>
+      </div>
+
+      <h1>Feliz Día Mamá</h1>
+      <p class="subtitle">Hay un mensaje especial esperándote</p>
+
+      <div class="music-control">
+        <button id="music-btn">
+          <span class="icon">💌</span>
+          <span class="text">Presiona para ver el mensaje</span>
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== MODAL ===== -->
+  <div id="message-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Cerrar">&times;</button>
+      <div class="modal-header-deco">
+        <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg" class="modal-deco-svg">
+          <path d="M0,20 Q25,0 50,20 Q75,40 100,20 Q125,0 150,20 Q175,40 200,20" fill="none" stroke="url(#decoGrad)" stroke-width="1.5" opacity="0.5"/>
+          <circle cx="100" cy="20" r="6" fill="url(#decoGrad)" opacity="0.6"/>
+          <circle cx="60" cy="18" r="3" fill="#ff8fab" opacity="0.4"/>
+          <circle cx="140" cy="18" r="3" fill="#ff8fab" opacity="0.4"/>
+          <circle cx="30" cy="22" r="2" fill="#c084fc" opacity="0.4"/>
+          <circle cx="170" cy="22" r="2" fill="#c084fc" opacity="0.4"/>
+          <defs>
+            <linearGradient id="decoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ff6b9d"/>
+              <stop offset="50%" stop-color="#c084fc"/>
+              <stop offset="100%" stop-color="#ff6b9d"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="modal-body">
+        <div class="greeting">Querida Mamá,</div>
+        <div class="deco-separator"><span>✿</span></div>
+        <p>Últimamente he sentido un vacío extraño, como si estuviera viendo la vida pasar desde una ventana. Ver a los demás compartir, reír, estar juntos… y yo aquí, en esta ciudad que a veces se siente tan fría, tan ajena. Es una mezcla de aburrimiento y desesperación que no sé bien cómo explicar.</p>
+        <p>Quisiera estar en casa, pero los días grises y este caos no me dejan llegar a ti. A veces siento que el mundo se mueve demasiado rápido y yo apenas puedo seguirle el ritmo. Hay días en los que todo pesa y dan ganas de rendirse, pero siempre hay algo — alguien — que me sostiene. Eres tú, mamá.</p>
+        <p>Desde que se fueron, la casa se siente tan distinta. Ellos me daban la tranquilidad de saber que estabas bien, que no estabas sola. Los extraño, y sé que tú también. Pero a pesar de todo, aquí seguimos, firmes.</p>
+        <p>No importa cuánto tiempo pase ni lo lejos que esté: tu amor es el hilo invisible que me mantiene en pie. Gracias por existir, por ser mi ancla, por ser mi mamá.</p>
+        <p>Te amo más de lo que las palabras pueden decir. Feliz Día de la Madre.</p>
+        <div class="deco-separator"><span>❀</span></div>
+        <p class="signature">Con todo mi amor,<br/>Rafael ❤️</p>
+        <div class="modal-controls">
+          <button id="modal-pause-btn" class="modal-music-btn">
+            <span class="icon">⏸</span>
+            <span class="text">Pausar música</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Audio oculto para la música de fondo -->
+  <audio id="bg-music" preload="auto" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
