@@ -15,7 +15,7 @@
      ============================================ */
   const audio = document.getElementById('bg-music');
   audio.loop = true;
-  const targetVolume = 0.30;
+  const targetVolume = 0.25;
   audio.volume = targetVolume;
 
   const audioPath = 'musica.mp3';
